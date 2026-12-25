@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "categories": [
   {
    "name": "법령 개정",
@@ -176,6 +176,10 @@
   {
    "name": "AI 변리사",
    "posts": [
+    {
+     "t": "변리사가 AI 에이전트를 직원으로 영입한 방법",
+     "u": "https://koreapatentinsider.blogspot.com/2026/12/blog-post.html"
+    },
     {
      "t": "유럽특허청 EPO OPS API, AI 에이전트에게 맡겨 쓰는 법",
      "u": "https://koreapatentinsider.blogspot.com/2026/12/epo-ops-api-ai-agent.html"
